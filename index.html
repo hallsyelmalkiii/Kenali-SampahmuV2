@@ -745,7 +745,7 @@
     // Muat model sekali. Foto tidak dikirim ke server; pemrosesan berlangsung di perangkat pengguna.
     btnCamera.disabled = true;
     btnUpload.disabled = true;
-    captureStatus.innerHTML = '<i class="fas fa-spinner fa-spin text-emerald-500 mr-1"></i> Memuat model AI...';
+    captureStatus.innerHTML = '<i class="fas fa-spinner fa-spin text-emerald-500 mr-1"></i> Memuat...';
     (async function loadModel() {
         try {
             await tf.ready();
